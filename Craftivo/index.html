@@ -283,6 +283,17 @@
   </div>
 </div>
 </div><!-- End .isotope-container row -->
+          <script id="shuffle-works">
+            (function () {
+              var box = document.querySelector('#portfolio .isotope-container');
+              var cards = Array.from(box.children).filter(function (c) { return c.matches('.portfolio-item'); });
+              for (var i = cards.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var t = cards[i]; cards[i] = cards[j]; cards[j] = t;
+              }
+              cards.forEach(function (c) { box.appendChild(c); });
+            })();
+          </script>
 
         </div><!-- End isotope-layout -->
 
