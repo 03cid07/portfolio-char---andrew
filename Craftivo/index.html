@@ -1,489 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Index - Craftivo Bootstrap Template</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Craftivo
-  * Template URL: https://bootstrapmade.com/craftivo-bootstrap-portfolio-template/
-  * Updated: Oct 04 2025 with Bootstrap v5.3.8
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charlie Florante Barte | Graphics and Visual Computing 2</title>
+<link rel="icon" href="assets/img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef4f8;--sheet:#fff;--ink:#17233b;--blue:#69b7dc;--red:#c9362c}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{background:var(--paper);color:var(--ink);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:inherit} a:focus-visible,video:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin:auto}
+nav{position:sticky;top:0;z-index:2;background:var(--ink);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding:.8rem 0}
+nav a{text-decoration:none;font-weight:600} nav a:hover{color:var(--blue)}
+header{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2.5rem;align-items:center;padding:4rem 0}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);margin-bottom:1rem}
+.sheet{display:block;background:var(--sheet);border:2px solid var(--ink);border-radius:4px;box-shadow:8px 8px 0 var(--blue);padding:2.2rem .75rem .75rem;position:relative}
+.sheet::before{content:"";position:absolute;top:.75rem;left:50%;translate:-50%;width:110px;height:12px;border-radius:6px;background:radial-gradient(circle,var(--ink) 6px,transparent 6.5px) center/14px 12px no-repeat,linear-gradient(90deg,var(--ink) 26px,transparent 26px 84px,var(--ink) 84px)}
+.sheet img,.sheet video{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}
+section{padding:3rem 0;border-top:2px dashed var(--blue)}
+h2{font-size:2.2rem;margin-bottom:1.75rem;color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:2.5rem}
+h3{font-size:1.2rem;margin:1.25rem 0 .25rem}
+footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:2rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
-<body class="index-page">
-
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center">
-
-      <a href="index.html" class="logo d-flex align-items-center me-auto">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.webp" alt=""> -->
-        <h1 class="sitename">My Portfolio</h1>
-      </a>
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
-
-      <a class="btn-getstarted" href="#about">Get Started</a>
-
-    </div>
-  </header>
-
-  <main class="main">
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
-
-      <img src="assets/img/profile/networking.webp" alt="" data-aos="fade-in">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row justify-content-center">
-          <div class="col-lg-8 text-center">
-            <h2>Hi, I'm Charlie Florante Barte</h2>
-            <span class="typed" data-typed-items="Networking"></span><span class="typed-cursor" aria-hidden="true">|</span>
-            <div class="social-links">
-              <a href="#"><i class="bi bi-twitter-x"></i></a>
-              <a href="#"><i class="bi bi-facebook"></i></a>
-              <a href="#"><i class="bi bi-instagram"></i></a>
-              <a href="#"><i class="bi bi-linkedin"></i></a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </section><!-- /Hero Section -->
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">About Me</span>
-        <h2>About Me</h2>
-        <p></p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-5">
-          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="150">
-            <div class="profile-card">
-              <div class="profile-header">
-                <div class="profile-avatar">
-                  <img src="assets/img/profile/profile-square-3.jpg" class="img-fluid" alt="">
-                  <div class="status-indicator"></div>
-                </div>
-                <h3>Charlie Florante Barte</h3>
-                <span class="role">Mabini Student</span>
-              </div>
-
-              <div class="profile-stats">
-                <div class="stat-item">
-                  <h4>3rd</h4>
-                  <p>Year</p>
-                </div>
-                <div class="stat-item">
-                  <h4>Student</h4>
-                  <p>Position</p>
-                </div>
-                <div class="stat-item">
-                  <h4>MC</h4>
-                  <p>School</p>
-                </div>
-              </div>
-
-              <div class="social-connect">
-                <a href="#"><i class="bi bi-linkedin"></i></a>
-                <a href="#"><i class="bi bi-github"></i></a>
-                <a href="#"><i class="bi bi-twitter"></i></a>
-                <a href="#"><i class="bi bi-instagram"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-8" data-aos="fade-left" data-aos-delay="200">
-            <div class="content-wrapper">
-              <div class="bio-section">
-                <div class="section-tag">About Me</div>
-                <h2>Applying for Networking Roles</h2>
-                <p>Networking isn't about collecting contacts — it's about planting seeds of trust and value today, so that when opportunity knocks tomorrow, you're not a stranger at the door, but someone they already know and remember.</p>
-                <p></p>
-              </div>
-
-              <div class="details-grid">
-                
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="300">
-                  <i class="bi bi-mortarboard"></i>
-                  <div class="detail-content">
-                    <span>Degree</span>
-                    <strong>Bachelor of Science in Computer Science</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="350">
-                  <i class="bi bi-geo-alt"></i>
-                  <div class="detail-content">
-                    <span>Based In</span>
-                    <strong>Camambugan Daet Camarines Norte</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="100">
-                  <i class="bi bi-envelope"></i>
-                  <div class="detail-content">
-                    <span>Email</span>
-                    <strong>Charliebarte@mabinicolleges.edu.ph</strong>
-                  </div>
-                </div>
-
-                <div class="detail-item" data-aos="fade-up" data-aos-delay="150">
-                  <i class="bi bi-phone"></i>
-                  <div class="detail-content">
-                    <span>Phone</span>
-                    <strong>09976747157</strong>
-                  </div>
-                </div>
-
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </section><!-- /About Section -->
-
-
-
-<!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Portfolio</span>
-        <h2>Portfolio</h2>
-        <p></p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
-            <li data-filter="*" class="filter-active">All Work</li>
-            <li data-filter=".filter-prelim">Prelim</li>
-            <li data-filter=".filter-midterm">Midterm</li>
-            <li data-filter=".filter-prefi">Pre-Final</li>
-            <li data-filter=".filter-finals">Finals</li>
-          </ul>
-
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
-          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-prelim">
-  <div class="portfolio-card">
-    <div class="portfolio-image-container">
-      <img src="assets/img/portfolio/prelim/model%20sheet.jpg" alt="Model Sheet" style="width:100%;height:260px;object-fit:cover">
-      <div class="portfolio-overlay">
-        <div class="portfolio-info"><span class="project-category">Prelim</span><h4>Pre-Assessment: Model Sheet</h4><p style="color:#fff;font-size:14px;margin:4px 0 0">A hand-drawn character model sheet on paper.</p></div>
-        <div class="portfolio-actions"><a href="assets/img/portfolio/prelim/model%20sheet.jpg" class="glightbox portfolio-link"><i class="bi bi-plus-lg"></i></a></div>
-      </div>
-    </div>
-    <div class="portfolio-meta"><div class="project-tags"><span class="tag">Digital</span></div><div class="project-year">2026</div></div>
-  </div>
-</div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-midterm">
-  <div class="portfolio-card">
-    <div class="portfolio-image-container">
-      <img src="assets/img/portfolio/midterm/module.jpg" alt="Module" style="width:100%;height:260px;object-fit:cover">
-      <div class="portfolio-overlay">
-        <div class="portfolio-info"><span class="project-category">Midterm</span><h4>Activity 1: Module Pages 25-26</h4><p style="color:#fff;font-size:14px;margin:4px 0 0">Written and illustrated answers on paper.</p></div>
-        <div class="portfolio-actions"><a href="assets/img/portfolio/midterm/module.jpg" class="glightbox portfolio-link"><i class="bi bi-plus-lg"></i></a></div>
-      </div>
-    </div>
-    <div class="portfolio-meta"><div class="project-tags"><span class="tag">Digital</span></div><div class="project-year">2026</div></div>
-  </div>
-</div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-prefi">
-  <div class="portfolio-card">
-    <div class="portfolio-image-container">
-      <img src="assets/img/portfolio/prefi/golf.jpg" alt="Golf" style="width:100%;height:260px;object-fit:cover">
-      <div class="portfolio-overlay">
-        <div class="portfolio-info"><span class="project-category">Pre-Final</span><h4>Self Check 3: Golf Storyboard</h4><p style="color:#fff;font-size:14px;margin:4px 0 0">Thumbnail storyboard of a man playing golf.</p></div>
-        <div class="portfolio-actions"><a href="assets/img/portfolio/prefi/golf.jpg" class="glightbox portfolio-link"><i class="bi bi-plus-lg"></i></a></div>
-      </div>
-    </div>
-    <div class="portfolio-meta"><div class="project-tags"><span class="tag">Digital</span></div><div class="project-year">2026</div></div>
-  </div>
-</div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-finals">
-  <div class="portfolio-card">
-    <div class="portfolio-image-container">
-      <video src="assets/img/portfolio/finals/walking.mp4" style="width:100%;height:260px;object-fit:cover" autoplay muted loop playsinline></video>
-      <div class="portfolio-overlay">
-        <div class="portfolio-info"><span class="project-category">Finals</span><h4>Final Exam: 2D Walk Cycle</h4><p style="color:#fff;font-size:14px;margin:4px 0 0">Walk cycle animation of my own character.</p></div>
-        <div class="portfolio-actions"><a href="assets/img/portfolio/finals/walking.mp4" class="glightbox portfolio-link"><i class="bi bi-plus-lg"></i></a></div>
-      </div>
-    </div>
-    <div class="portfolio-meta"><div class="project-tags"><span class="tag">Digital</span></div><div class="project-year">2026</div></div>
-  </div>
-</div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-finals">
-  <div class="portfolio-card">
-    <div class="portfolio-image-container">
-      <video src="assets/img/portfolio/finals/running.mp4" style="width:100%;height:260px;object-fit:cover" autoplay muted loop playsinline></video>
-      <div class="portfolio-overlay">
-        <div class="portfolio-info"><span class="project-category">Finals</span><h4>Final Exam: 2D Run Cycle</h4><p style="color:#fff;font-size:14px;margin:4px 0 0">Run cycle animation of my own character.</p></div>
-        <div class="portfolio-actions"><a href="assets/img/portfolio/finals/running.mp4" class="glightbox portfolio-link"><i class="bi bi-plus-lg"></i></a></div>
-      </div>
-    </div>
-    <div class="portfolio-meta"><div class="project-tags"><span class="tag">Digital</span></div><div class="project-year">2026</div></div>
-  </div>
-</div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-finals">
-  <div class="portfolio-card">
-    <div class="portfolio-image-container">
-      <video src="assets/img/portfolio/finals/jumping.mp4" style="width:100%;height:260px;object-fit:cover" autoplay muted loop playsinline></video>
-      <div class="portfolio-overlay">
-        <div class="portfolio-info"><span class="project-category">Finals</span><h4>Final Exam: 2D Jump Cycle</h4><p style="color:#fff;font-size:14px;margin:4px 0 0">Jump cycle animation of my own character.</p></div>
-        <div class="portfolio-actions"><a href="assets/img/portfolio/finals/jumping.mp4" class="glightbox portfolio-link"><i class="bi bi-plus-lg"></i></a></div>
-      </div>
-    </div>
-    <div class="portfolio-meta"><div class="project-tags"><span class="tag">Digital</span></div><div class="project-year">2026</div></div>
-  </div>
-</div>
-<div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-prefi">
-  <div class="portfolio-card">
-    <div class="portfolio-image-container">
-      <video src="assets/img/portfolio/prefi/bouncing%20ball.mp4" style="width:100%;height:260px;object-fit:cover" autoplay muted loop playsinline></video>
-      <div class="portfolio-overlay">
-        <div class="portfolio-info"><span class="project-category">Pre-Final</span><h4>Bouncing Ball Animation</h4><p style="color:#fff;font-size:14px;margin:4px 0 0">A short animation of a bouncing ball.</p></div>
-        <div class="portfolio-actions"><a href="assets/img/portfolio/prefi/bouncing%20ball.mp4" class="glightbox portfolio-link"><i class="bi bi-plus-lg"></i></a></div>
-      </div>
-    </div>
-    <div class="portfolio-meta"><div class="project-tags"><span class="tag">Digital</span></div><div class="project-year">2026</div></div>
-  </div>
-</div>
-</div><!-- End .isotope-container row -->
-          <script id="shuffle-works">
-            (function () {
-              var box = document.querySelector('#portfolio .isotope-container');
-              var cards = Array.from(box.children).filter(function (c) { return c.matches('.portfolio-item'); });
-              for (var i = cards.length - 1; i > 0; i--) {
-                var j = Math.floor(Math.random() * (i + 1));
-                var t = cards[i]; cards[i] = cards[j]; cards[j] = t;
-              }
-              cards.forEach(function (c) { box.appendChild(c); });
-            })();
-          </script>
-
-        </div><!-- End isotope-layout -->
-
-      </div>
-
-    </section><!-- /Portfolio Section -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Contact</span>
-        <h2>Contact</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4">
-            <div class="info-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-geo-alt"></i>
-              </div>
-              <div>
-                <h3>Address</h3>
-                <p>2847 Oak Street, San Francisco, CA 94102</p>
-              </div>
-            </div>
-
-            <div class="info-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-telephone"></i>
-              </div>
-              <div>
-                <h3>Call Me</h3>
-                <p>+1 (555) 234-5678</p>
-              </div>
-            </div>
-
-            <div class="info-item">
-              <div class="icon-wrapper">
-                <i class="bi bi-envelope"></i>
-              </div>
-              <div>
-                <h3>Email Me</h3>
-                <p>alex@example.com</p>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-8">
-            <form action="forms/contact.php" method="post" class="php-email-form">
-              <div class="row gy-4">
-
-                <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
-                </div>
-
-                <div class="col-md-6">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                  <button type="submit">Send Message</button>
-                </div>
-
-              </div>
-            </form>
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Contact Section -->
-
-  </main>
-
-  <footer id="footer" class="footer">
-
-    <div class="container footer-top">
-      <div class="row gy-4">
-        <div class="col-lg-5 col-md-12 footer-about">
-          <a href="index.html" class="logo d-flex align-items-center">
-            <span class="sitename">Craftivo</span>
-          </a>
-          <p>Cras fermentum odio eu feugiat lide par naso tierra. Justo eget nada terra videa magna derita valies darta donna mare fermentum iaculis eu non diam phasellus.</p>
-          <div class="social-links d-flex mt-4">
-            <a href=""><i class="bi bi-twitter-x"></i></a>
-            <a href=""><i class="bi bi-facebook"></i></a>
-            <a href=""><i class="bi bi-instagram"></i></a>
-            <a href=""><i class="bi bi-linkedin"></i></a>
-          </div>
-        </div>
-
-        <div class="col-lg-2 col-6 footer-links">
-          <h4>Useful Links</h4>
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About us</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Terms of service</a></li>
-            <li><a href="#">Privacy policy</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-2 col-6 footer-links">
-          <h4>Our Services</h4>
-          <ul>
-            <li><a href="#">Web Design</a></li>
-            <li><a href="#">Web Development</a></li>
-            <li><a href="#">Product Management</a></li>
-            <li><a href="#">Marketing</a></li>
-            <li><a href="#">Graphic Design</a></li>
-          </ul>
-        </div>
-
-        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
-          <h4>Contact Us</h4>
-          <p>A108 Adam Street</p>
-          <p>New York, NY 535022</p>
-          <p>United States</p>
-          <p class="mt-4"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
-          <p><strong>Email:</strong> <span>info@example.com</span></p>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="container copyright text-center mt-4">
-      <p>© <span>Copyright</span> <strong class="px-1 sitename">Craftivo</strong> <span>All Rights Reserved</span></p>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
-      </div>
-    </div>
-
-  </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+<body>
+<nav><div class="wrap"><a href="#top">Home</a><a href="#prelim">Prelim</a><a href="#midterm">Midterm</a><a href="#prefinal">Pre-Final</a><a href="#finals">Finals</a><a href="#about">About</a></div></nav>
+<main class="wrap" id="top">
+<header>
+<div><h1>Graphics and Visual Computing 2</h1><p>My activities in CS Elective 2, from the first model sheet to the final walk, run and jump cycles.</p><p><strong>Charlie Florante Barte</strong><br>Instructor: Andrew Garcia</p></div>
+<div class="sheet"><video id="hero" src="assets/img/portfolio/finals/walking.mp4" muted loop playsinline autoplay aria-label="My character walking"></video></div>
+</header>
+<section id="prelim"><h2>Prelim</h2><div class="grid">
+<figure><a class="sheet" href="assets/img/portfolio/prelim/model%20sheet.jpg" target="_blank"><img src="assets/img/portfolio/prelim/model%20sheet.jpg" alt="Model sheet" loading="lazy"></a><figcaption><h3>Pre-Assessment: Model Sheet</h3><p>A hand-drawn character model sheet on paper.</p></figcaption></figure>
+</div></section>
+<section id="midterm"><h2>Midterm</h2><div class="grid">
+<figure><a class="sheet" href="assets/img/portfolio/midterm/module.jpg" target="_blank"><img src="assets/img/portfolio/midterm/module.jpg" alt="Module pages" loading="lazy"></a><figcaption><h3>Activity 1: Module Pages 25-26</h3><p>Written and illustrated answers on paper.</p></figcaption></figure>
+</div></section>
+<section id="prefinal"><h2>Pre-Final</h2><div class="grid">
+<figure><a class="sheet" href="assets/img/portfolio/prefi/golf.jpg" target="_blank"><img src="assets/img/portfolio/prefi/golf.jpg" alt="Golf storyboard" loading="lazy"></a><figcaption><h3>Self Check 3: Golf Storyboard</h3><p>Thumbnail storyboard of a man playing golf.</p></figcaption></figure>
+<figure><div class="sheet"><video src="assets/img/portfolio/prefi/bouncing%20ball.mp4" controls muted loop playsinline preload="metadata"></video></div><figcaption><h3>Bouncing Ball Animation</h3><p>A short animation of a bouncing ball.</p></figcaption></figure>
+</div></section>
+<section id="finals"><h2>Finals</h2><div class="grid">
+<figure><div class="sheet"><video src="assets/img/portfolio/finals/walking.mp4" controls muted loop playsinline preload="metadata"></video></div><figcaption><h3>Final Exam: 2D Walk Cycle</h3><p>Walk cycle animation of my own character.</p></figcaption></figure>
+<figure><div class="sheet"><video src="assets/img/portfolio/finals/running.mp4" controls muted loop playsinline preload="metadata"></video></div><figcaption><h3>Final Exam: 2D Run Cycle</h3><p>Run cycle animation of my own character.</p></figcaption></figure>
+<figure><div class="sheet"><video src="assets/img/portfolio/finals/jumping.mp4" controls muted loop playsinline preload="metadata"></video></div><figcaption><h3>Final Exam: 2D Jump Cycle</h3><p>Jump cycle animation of my own character.</p></figcaption></figure>
+</div></section>
+<section id="about"><h2>About me</h2><p>I'm a 3rd year Bachelor of Science in Computer Science student at Mabini Colleges, Inc. This site is my final project for Graphics and Visual Computing 2.</p><p><a href="mailto:Charliebarte@mabinicolleges.edu.ph">Charliebarte@mabinicolleges.edu.ph</a></p></section>
+</main>
+<footer><div class="wrap">Charlie Florante Barte, 2026</div></footer>
+<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){var v=document.getElementById('hero');v.removeAttribute('autoplay');v.pause();v.controls=true}</script>
 </body>
-
 </html>
